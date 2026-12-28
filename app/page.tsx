@@ -250,21 +250,33 @@ export default function Home() {
       </section>
 
       {/* RODAPÉ */}
-      <footer className="border-t border-purple-100 bg-white px-6 py-8">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 text-center sm:flex-row sm:text-left">
-          <span className="text-lg font-black">
-            LIFE<span className="text-violet-600">HACK.</span>
-          </span>
+     
+<footer className="border-t border-purple-100 bg-white px-6 py-10">
+  <div className="mx-auto flex max-w-7xl flex-col items-center gap-6">
+    <span className="text-xl font-black">
+      LIFE<span className="text-violet-600">HACK.</span>
+    </span>
 
-          <p className="text-xs text-gray-400">
-            © 2026 LIFEHACK. Todos os direitos reservados.
-          </p>
+    <nav className="flex flex-wrap justify-center gap-x-6 gap-y-3 text-sm text-gray-500">
+      <a href="/sobre" className="hover:text-violet-600">Sobre</a>
+      <a href="/contato" className="hover:text-violet-600">Contato</a>
+      <a href="/privacidade" className="hover:text-violet-600">Política de Privacidade</a>
+      <a href="/termos" className="hover:text-violet-600">Termos de Uso</a>
+    </nav>
 
-          <a href="#ferramentas" className="text-xs font-bold text-violet-600 hover:underline">
-            Explorar ferramentas ↑
-          </a>
-        </div>
-      </footer>
+    <a
+      href="#ferramentas"
+      className="text-xs font-bold text-violet-600 hover:underline"
+    >
+      Explorar ferramentas ↑
+    </a>
+
+    <p className="text-xs text-gray-400">
+      © 2026 LIFEHACK. Todos os direitos reservados.
+    </p>
+  </div>
+</footer>
+
 
     </main>
   );
