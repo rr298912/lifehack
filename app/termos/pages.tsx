@@ -53,7 +53,9 @@ export default function Termos() {
           </div>
 
           <div>
-            <h2 className="text-xl font-semibold">5. Propriedade intelectual</h2>
+            <h2 className="text-xl font-semibold">
+              5. Propriedade intelectual
+            </h2>
             <p>
               A identidade visual, o conteúdo e os elementos próprios
               do LIFEHACK são protegidos pela legislação aplicável.
@@ -62,7 +64,9 @@ export default function Termos() {
           </div>
 
           <div>
-            <h2 className="text-xl font-semibold">6. Serviços de terceiros</h2>
+            <h2 className="text-xl font-semibold">
+              6. Serviços de terceiros
+            </h2>
             <p>
               O site pode apresentar anúncios e utilizar serviços
               externos, sujeitos aos respectivos termos e políticas.
@@ -80,8 +84,13 @@ export default function Termos() {
           <div>
             <h2 className="text-xl font-semibold">8. Contato</h2>
             <p>
-              Para dúvidas sobre estes termos, acesse nossa
-              página de contato.
+              Para dúvidas sobre estes termos, acesse nossa{" "}
+              <a
+                href="/contato"
+                className="text-purple-700 underline hover:text-purple-900"
+              >
+                página de contato
+              </a>.
             </p>
           </div>
         </section>
