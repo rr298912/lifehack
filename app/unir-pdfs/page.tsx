@@ -45,11 +45,14 @@ export default function UnirPDFs() {
         paginas.forEach((pagina) => pdfFinal.addPage(pagina));
       }
 
-      const pdfBytes = await pdfFinal.save();
-      const blob = new Blob([pdfBytes], {
-        type: "application/pdf",
-      });
+    const pdfBytes = await pdfFinal.save();
 
+const buffer = new ArrayBuffer(pdfBytes.byteLength);
+new Uint8Array(buffer).set(pdfBytes);
+
+const blob = new Blob([buffer], {
+  type: "application/pdf",
+});
       if (resultado) URL.revokeObjectURL(resultado);
 
       setResultado(URL.createObjectURL(blob));
